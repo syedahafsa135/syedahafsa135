@@ -1,7 +1,7 @@
 ## Hi, I'm Syeda Hafsa 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=B4386A&center=true&vCenter=true&width=560&lines=Turning+data+and+systems+into+decisions;Data+analytics+%7C+Machine+learning+%7C+Software;Master+of+Data+Science+%40+UKM" alt="Turning data and systems into decisions. Data analytics, machine learning, software. Master of Data Science at UKM." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=B4386A&center=true&vCenter=true&width=560&lines=Turning+data+into+decisions;Data+analysis+%7C+Data+science+%7C+Business+analysis;Master+of+Data+Science+%40+UKM" alt="Turning data into decisions. Data analysis, data science, business analysis. Master of Data Science at UKM." />
 </div>
 
 <p align="center">
@@ -10,30 +10,45 @@
   <a href="mailto:syedahafsa135@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm a **Computer and Information Systems Engineer** (BE, NED University) doing a **Master of Data Science at Universiti Kebangsaan Malaysia**. I find the story in messy data, then build the dashboard, model or tool that tells it. Effect sizes beside p-values, recall beside accuracy, and a test set nobody peeks at. ✦
+I'm a **Computer and Information Systems Engineer** (BE, NED University) doing a **Master of Data Science at Universiti Kebangsaan Malaysia**. I find the story in messy data, then build the dashboard, model or plan that answers the question. Effect sizes beside p-values, recall beside accuracy, and a test set nobody peeks at. ✦
 
-**Open to:** internships, graduate and entry-level roles in data, ML and software.
+**Open to:** internships, graduate and entry-level roles as a data analyst, data scientist or business analyst.
 
-## 🧭 What I work on
+## 🧭 What I work with
 
-| Data and analytics | Machine learning and vision | Software and systems |
+| Data analysis and BI | Data science and ML | Business analysis |
 |---|---|---|
-| Python, R, SQL, Power BI, WEKA | scikit-learn, imbalanced-learn, YOLO | Streamlit, Flask, Firebase |
-| Cleaning, EDA, hypothesis testing | Model comparison with statistical tests | HTML, CSS, JavaScript |
-| Dashboards, KPIs, executive summaries | OpenCV, MediaPipe, MATLAB image processing | Git, documentation, presenting to non-technical teams |
+| SQL (CTEs, window functions), Python (pandas), R | scikit-learn, imbalanced-learn, model tuning with cross-validation | Excel modelling, Solver and OpenSolver optimisation |
+| Data cleaning, EDA, hypothesis testing | Classification, regression, forecasting | What-if scenarios and sensitivity analysis |
+| Power BI, dashboards, KPIs, ETL pipelines | Model comparison and statistical tests | Weighted scoring, decision models, presenting to non-technical audiences |
 
 ## 📌 Featured projects
 
+**Data analysis and business analysis**
+
 | Project | What I found |
 |---|---|
-| [Loan default classification](https://github.com/syedahafsa135/loan-default-classification) | Five classifiers, leakage-free CV, Friedman/Wilcoxon tests on 255,347 loans. Tuned AdaBoost: **test AUC 0.740, recall 0.659** |
-| [Hotel booking statistics in R](https://github.com/syedahafsa135/hotel-booking-statistical-analysis-r) | Found ~129,000 hidden "NULL" gaps; season + hotel interaction lifted adjusted R² from **.223 to .551** |
-| [CCTV anomaly detection](https://github.com/syedahafsa135/survelliance-website) (team FYP) | Trained the fall and jump model (YOLO11n, 15,000+ images): **0.716 recall** |
-| [Sales prediction](https://github.com/syedahafsa135/CodeAlpha_SalesPrediction) | Random Forest, **R² 0.981** on held-out markets; TV and radio drive sales |
-| [Car price prediction](https://github.com/syedahafsa135/CodeAlpha_CarPricePrediction) | Random Forest, **R² 0.964** on held-out cars; new price carries 0.88 of importance |
-| [Multiple disease prediction](https://github.com/syedahafsa135/Multiple_Disease_Prediction_System) | Streamlit app; heart model **0.906 recall**, and an honest look at the diabetes model's 0.519 |
+| [Crime and population in Malaysia](https://github.com/syedahafsa135/crime-population-malaysia) | SQL, visual ETL and a 10-chart dashboard on 289,215 public records. Crime fell **53.3%** from 2016 to 2023, and per person Kuala Lumpur ranks first (**213.7 per 100,000**), not Selangor |
+| [Stock allocation under limited supply](https://github.com/syedahafsa135/bidara-inventory-allocation) | Forecast and Excel Solver plan for 8 products in 12 states: **RM1,186,031** from 80,449 units, with every state getting 79 to 80% of demand |
+| [Loan default risk in SQL](https://github.com/syedahafsa135/loan-default-sql) | 11 risk questions on 255,347 loans. Four red flags take the default rate from **4.9% to 53.2%** |
+| [Targeted fuel subsidy system](https://github.com/syedahafsa135/fuel-subsidy-optimisation) | Prediction plus optimisation of a RM120,000 budget: **143 households** funded, 89.2% of the money to B40 households |
+| [Hotel booking statistics in R](https://github.com/syedahafsa135/hotel-booking-statistical-analysis-r) | Found about 129,000 hidden "NULL" gaps. Season and hotel together lifted adjusted R² from **.223 to .551** |
+| [Kafe Sihat pricing model](https://github.com/syedahafsa135/kafe-sihat-pricing) | Demand and cost model for three prices. RM1.50 meets the **RM6,000** weekly profit target, with a thin margin |
+| [Family car decision model](https://github.com/syedahafsa135/car-decision-model) | Nine-year cost model and weighted scoring. The Perodua Alza scored highest (**0.952**) under all six weight sets |
 
-More, including the P2P lending risk analysis from my Technocolabs internship, is on my [portfolio](https://syedahafsa135.github.io/#projects).
+**Data science and machine learning**
+
+| Project | What I found |
+|---|---|
+| [Credit card default prediction](https://github.com/syedahafsa135/credit-card-default-prediction) | Three tuned models on 29,965 clients. Gradient Boosting: **test AUC 0.780, recall 0.638**, and the smallest overfitting gap |
+| [Loan default classification](https://github.com/syedahafsa135/loan-default-classification) | Five classifiers, leakage-free CV, Friedman/Wilcoxon tests on 255,347 loans. Tuned AdaBoost: **test AUC 0.740, recall 0.659** |
+| [Health insurance EDA](https://github.com/syedahafsa135/health-insurance-eda) | Three outlier methods flagged the same **5 rows**, and they alone created the BMI–charges correlation (0.18 → 0.05) |
+| [Sales prediction](https://github.com/syedahafsa135/CodeAlpha_SalesPrediction) | Random Forest, **R² 0.981** on held-out markets. TV and radio drive sales |
+| [Car price prediction](https://github.com/syedahafsa135/CodeAlpha_CarPricePrediction) | Random Forest, **R² 0.964** on held-out cars. New price carries 0.88 of importance |
+| [CCTV anomaly detection](https://github.com/syedahafsa135/survelliance-website) (final year project) | Trained the fall and jump model (YOLO11n, 15,000+ images): **0.716 recall** |
+| [Multiple disease prediction](https://github.com/syedahafsa135/Multiple_Disease_Prediction_System) | Streamlit app. Heart model **0.906 recall**, and an honest look at the diabetes model's 0.519 |
+
+More, including the P2P lending risk analysis from my Technocolabs internship and a live ordering website I built for a home kitchen, is on my [portfolio](https://syedahafsa135.github.io/#projects).
 
 ## ✍️ Featured articles
 
